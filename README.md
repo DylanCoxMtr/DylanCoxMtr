@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "As We Look Ahead Into The Next Century, Leaders Will Be Those Who Empower Others." — *Bill Gates*
+> "Sell your cleverness and buy bewilderment. Cleverness is mere opinion. Bewilderment brings intuitive knowledge." — *Rumi*
 <!-- QUOTE_END -->
