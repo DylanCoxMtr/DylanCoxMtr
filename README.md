@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "Intellectuals Solve Problems, Geniuses Prevent Them." — *Albert Einstein*
+> "Learning Never Exhausts The Mind." — *Leonardo Da Vinci*
 <!-- QUOTE_END -->
