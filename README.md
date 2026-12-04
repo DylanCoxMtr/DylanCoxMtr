@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "Lead such a life, that, when you die, the people may mourn you, and while you are alive they long for your company." — *Ali ibn Abi Talib (R.A)*
+> "Character May Almost Be Called The Most Effective Means Of Persuasion." — *Aristotle*
 <!-- QUOTE_END -->
