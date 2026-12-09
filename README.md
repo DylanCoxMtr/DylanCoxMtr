@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "Tell Me And I Forget. Teach Me And I Remember. Involve Me And I Learn." — *Benjamin Franklin*
+> "He who builds a masjid in the way of Allah, God will build a house for him in the paradise." — *Abu Bakr (R.A)*
 <!-- QUOTE_END -->
