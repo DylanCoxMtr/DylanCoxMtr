@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "One Of The Greatest Discoveries A Man Makes, One Of His Great Surprises, Is To Find He Can Do What He Was Afraid He Couldn'T Do." — *Henry Ford*
+> "Perfecting one's intellect causes one to speak less, and those words spoken will be adorned with wisdom." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
