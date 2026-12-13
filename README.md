@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "Perfecting one's intellect causes one to speak less, and those words spoken will be adorned with wisdom." — *Ali ibn Abi Talib (R.A)*
+> "To Give Victory To The Right, Not Bloody Bullets, But Peaceful Ballots Only, Are Necessary." — *Abraham Lincoln*
 <!-- QUOTE_END -->
