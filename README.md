@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "Anger Is Never Without A Reason, But Seldom With A Good One." — *Benjamin Franklin*
+> "The Roots Of All Goodness Lie In The Soil Of Appreciation For Goodness." — *Dalai Lama*
 <!-- QUOTE_END -->
