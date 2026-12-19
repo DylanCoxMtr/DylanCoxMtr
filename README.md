@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "To whatever extent a person's knowledge increases, his attention will be turned more towards his soul." — *Ali ibn Abi Talib (R.A)*
+> "With God In Charge, I Believe Everything Will Work Out For The Best In The End." — *Henry Ford*
 <!-- QUOTE_END -->
