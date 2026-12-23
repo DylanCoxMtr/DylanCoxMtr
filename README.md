@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "We'Re Getting Hurt, But I'M A Long-Term Investor." — *Al Waleed Bin Talal*
+> "Do Not Fear Mistakes. You Will Know Failure. Continue To Reach Out." — *Benjamin Franklin*
 <!-- QUOTE_END -->
