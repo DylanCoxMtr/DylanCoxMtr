@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "Do Not Fear Mistakes. You Will Know Failure. Continue To Reach Out." — *Benjamin Franklin*
+> "The Difference Between A Mountain And A Molehill Is Your Perspective." — *Al Neuharth*
 <!-- QUOTE_END -->
