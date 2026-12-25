@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "The Difference Between A Mountain And A Molehill Is Your Perspective." — *Al Neuharth*
+> "Unbelievable, Yet, What Else Could It Be?" — *Jim Courier*
 <!-- QUOTE_END -->
