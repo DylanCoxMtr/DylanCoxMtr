@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "Unbelievable, Yet, What Else Could It Be?" — *Jim Courier*
+> "Silence is an ocean. Speech is a river. When the ocean is searching for you, don't walk into the river. Listen to the ocean." — *Rumi*
 <!-- QUOTE_END -->
