@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "When I Do Good, I Feel Good. When I Do Bad, I Feel Bad. That'S My Religion." — *Abraham Lincoln*
+> "Silence is golden when you can't think of a good answer." — *Muhammad Ali*
 <!-- QUOTE_END -->
