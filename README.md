@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "Silence is golden when you can't think of a good answer." — *Muhammad Ali*
+> "No Matter What People Tell You, Words And Ideas Can Change The World." — *Robin Williams*
 <!-- QUOTE_END -->
