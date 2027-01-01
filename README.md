@@ -5,5 +5,5 @@
 #!/usr/bin/env bash
 "Building, breaking, and securing networks & systems."
 <!-- QUOTE_START -->
-> "The Best Way To Know God Is To Love Many Things." — *Vincent Van Gogh*
+> "Be dignified, honest and truthful." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
